@@ -12,3 +12,22 @@ Welcome to our project! This project aims to teach relatively new GitHub users a
  5. Type a question mark anywhere on GitHub to pop up a cheat sheet of all available keyboard shortcuts for that specific page.
  6. Use Draft Pull Requests when you want early feedback on unfinished work without accidentally letting someone merge it.
  7. Star repositories you like to bookmark them, and organize your stars into custom lists to keep your resources tidy.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Conflict Practice Test Hello Hello
