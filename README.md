@@ -13,6 +13,24 @@ Welcome to our project! This project aims to teach relatively new GitHub users a
  6. Use Draft Pull Requests when you want early feedback on unfinished work without accidentally letting someone merge it.
  7. Star repositories you like to bookmark them, and organize your stars into custom lists to keep your resources tidy.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Conflict Practice Test Hello Hello
 # Learning Resources 
 Want to learn more about GitHub and understand its features better? Here are some beginner-friendly video tutorials that can help you explore GitHub, learn its navigation, and understand how it works.
 
